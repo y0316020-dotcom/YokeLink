@@ -15,16 +15,16 @@ Yoke 是面向 Android 与 Windows 10 / Windows 11 的局域网远程桌面项�
 
 ## 版本与下载
 
-计划统一发布版本：**v1.5.2**。
+当前发布版本：**v1.5.2**。
 
-| 平台 | 发布状态 |
-| --- | --- |
-| Android | 安装包待上传 |
-| Windows 10 | 安装包待上传 |
-| Windows 11 | 安装包待上传 |
-| 项目源码 | 待上传 |
+| 平台 | 安装包版本 | 下载 |
+| --- | --- | --- |
+| Android | 1.5.2 | [下载 APK](https://github.com/y0316020-dotcom/Yoke/releases) |
+| Windows 10 x64 | 1.5.0 | [下载安装包](https://github.com/y0316020-dotcom/Yoke/releases) |
+| Windows 11 x64 | 1.5.0 | [下载安装包](https://github.com/y0316020-dotcom/Yoke/releases) |
+| 项目源码 | — | 待上传 |
 
-发布后可在 [Releases](https://github.com/y0316020-dotcom/Yoke/releases) 下载。上述功能为项目设计及此前版本的功能说明，尚未在此仓库验证完整构建。
+三个平台的安装包已发布，可在 [Releases](https://github.com/y0316020-dotcom/Yoke/releases) 中选择对应文件下载。上述功能为项目设计及此前版本的功能说明，尚未在此仓库验证完整构建。
 
 ## 使用说明
 
