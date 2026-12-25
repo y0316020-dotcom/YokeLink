@@ -4,6 +4,23 @@
 
 YokeLink 是面向 Android 与 Windows 10 / Windows 11 的局域网远程桌面项目，旨在提供低延迟的画面传输、桌面操作与游戏控制体验。
 
+无需注册或登录账号，无需依赖云端服务器；在同一局域网内即可直接配对与使用，运行时不依赖第三方云服务。
+
+## 版本与下载
+
+项目现使用 YokeLink 名称，已发布的安装包及源码压缩包保留原 Yoke 文件名。
+
+当前发布版本：**v1.5.2**。
+
+| 平台 | 安装包版本 | 下载 |
+| --- | --- | --- |
+| Android | 1.5.2 | [下载 APK](https://github.com/y0316020-dotcom/YokeLink/releases) |
+| Windows 10 x64 | 1.5.0 | [下载安装包](https://github.com/y0316020-dotcom/YokeLink/releases) |
+| Windows 11 x64 | 1.5.0 | [下载安装包](https://github.com/y0316020-dotcom/YokeLink/releases) |
+| 项目源码 | 1.5.2 | [下载源码 ZIP](./Yoke-1.5.2-source.zip?raw=true) |
+
+三个平台的安装包已发布，可在 [Releases](https://github.com/y0316020-dotcom/YokeLink/releases) 中选择对应文件下载。项目源码压缩包已上传至仓库，尚未在此仓库验证完整构建。
+
 ## 功能介绍
 
 ### 远程桌面与串流
@@ -44,25 +61,20 @@ YokeLink 是面向 Android 与 Windows 10 / Windows 11 的局域网远程桌面�
 
 以上为已开发版本的功能说明，具体兼容性及实际表现以设备测试为准。
 
-## 版本与下载
-
-项目现使用 YokeLink 名称，已发布的安装包及源码压缩包保留原 Yoke 文件名。
-
-当前发布版本：**v1.5.2**。
-
-| 平台 | 安装包版本 | 下载 |
-| --- | --- | --- |
-| Android | 1.5.2 | [下载 APK](https://github.com/y0316020-dotcom/Yoke/releases) |
-| Windows 10 x64 | 1.5.0 | [下载安装包](https://github.com/y0316020-dotcom/Yoke/releases) |
-| Windows 11 x64 | 1.5.0 | [下载安装包](https://github.com/y0316020-dotcom/Yoke/releases) |
-| 项目源码 | 1.5.2 | [下载源码 ZIP](./Yoke-1.5.2-source.zip?raw=true) |
-
-三个平台的安装包已发布，可在 [Releases](https://github.com/y0316020-dotcom/Yoke/releases) 中选择对应文件下载。项目源码压缩包已上传至仓库，尚未在此仓库验证完整构建。
-
 ## 使用说明
 
 在电脑端启动共享，在同一可信局域网内使用 Android 客户端连接并完成配对。仅控制本人拥有或明确获得授权的设备。
 
-## 开源许可
+## 从源码构建
 
-项目源码已公开提供下载，开源许可证尚未正式发布。
+1. 下载上方源码 ZIP 并解压，或执行 `git clone https://github.com/y0316020-dotcom/YokeLink.git` 后解压仓库中的源码 ZIP。
+2. 检查解压后的项目目录、构建配置和依赖说明，按实际配置安装对应 SDK、编译工具链及依赖。
+3. Android：使用源码指定的构建工具生成 APK；自行配置发布签名。自行签名的 APK 可能无法覆盖官方安装包。
+4. Windows：使用源码指定的工具链构建 x64 主程序，并按项目实际打包配置生成安装包。
+5. 在 Windows 10、Windows 11 与 Android 实机上验证配对、串流、音频和输入功能。
+
+目前尚未核验源码压缩包内部构建配置，因此具体工具版本、命令、输出路径和完整可复现构建流程待补充。
+
+## 自由使用与开源声明
+
+本项目原创代码采用 MIT License，允许免费使用、学习、修改、复制、分发及商业使用，无需公开修改后的源码。分发软件或其重要部分时须保留原版权声明及 MIT 许可声明。第三方组件仍遵循各自的许可证。详见 [LICENSE](./LICENSE)。
