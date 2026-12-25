@@ -6,6 +6,14 @@ YokeLink 是面向 Android 与 Windows 10 / Windows 11 的局域网远程桌面�
 
 无需注册或登录账号，无需依赖云端服务器；在同一局域网内即可直接配对与使用，运行时不依赖第三方云服务。
 
+<table>
+<tr>
+<td align="center" width="33%"><sub>最高分辨率</sub><h1>4K</h1>3840 × 2160</td>
+<td align="center" width="33%"><sub>最高刷新率</sub><h1>144 Hz</h1>高刷新率串流</td>
+<td align="center" width="33%"><sub>最高视频码率</sub><h1>300</h1>Mbps</td>
+</tr>
+</table>
+
 ## 版本与下载
 
 项目现使用 YokeLink 名称，已发布的安装包及源码压缩包保留原 Yoke 文件名。
